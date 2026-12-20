@@ -12,22 +12,21 @@ html {
   display: flex;
   justify-content: center;
   align-items: center;
-  inline-size: 1200px;
-  block-size: 100%;
   margin: auto;
   color: #fff;
-  font-family: 'Fira Sans Condensed', sans-serif;
+  font-family: "Fira Sans Condensed", sans-serif;
   font-size: 18px;
   background-color: #1b1919;
+  inline-size: 1200px;
+  block-size: 100%;
 }
 
 .content {
   display: flex;
   align-items: flex-end;
-  width: 1140px;
   gap: 30px;
+  width: 1140px;
 }
-
 
 h1,
 h2,
@@ -50,10 +49,10 @@ ol {
 
 .visually-hidden {
   position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
   overflow: hidden;
   clip: rect(0 0 0 0);
+  inline-size: 1px;
+  block-size: 1px;
   clip-path: inset(50%);
   white-space: nowrap;
 }
@@ -68,16 +67,15 @@ ol {
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background-color: #D9D9D9;
+  background-color: #d9d9d9;
 }
-
 
 .content__details {
   display: flex;
   flex-direction: column;
+  row-gap: 26px;
   width: 100%;
   height: 100%;
-  row-gap: 26px;
 }
 
 .title {
@@ -90,16 +88,16 @@ ol {
 }
 
 .content__accent {
-  color: rgba(84, 80, 80, 1); 
+  color: rgba(84, 80, 80, 1);
 }
 
 .content__list-container {
-  height: 298px;
-  overflow: auto;
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 30px;
-  position: relative;
+  height: 298px;
+  overflow: auto;
 }
 
 .content__list {
@@ -118,9 +116,9 @@ ol {
 
 .content__card-link {
   display: block;
-  text-decoration: none;
   color: #fff;
-  cursor: pointer; 
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .content__card-link:hover {
@@ -137,7 +135,7 @@ ol {
 }
 
 .content__card-link:focus-visible {
-  outline: 1px #fff solid; 
+  outline: 1px #fff solid;
 }
 
 .content__card-link_current {
@@ -150,41 +148,41 @@ ol {
 }
 
 .content__video-card-description-container {
-  width: 196px;
-  flex-grow: 1;
   display: flex;
   flex-direction: column;
+  flex-grow: 1;
   gap: 6px;
+  width: 196px;
 }
 
 .content__video-card-title {
   width: 100%;
+  overflow: hidden;
   font-family: Oswald, sans-serif;
   font-weight: 700;
   font-size: 30px;
   line-height: 100%;
   letter-spacing: 0;
   text-transform: uppercase;
-  white-space: nowrap;
-  overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .content__video-card-description {
-  width: 100%;
   display: -webkit-box;
-  -webkit-line-clamp: 4;     
-  -webkit-box-orient: vertical;
+  width: 100%;
   overflow: hidden;
   font-weight: 400;
   font-size: 18px;
   line-height: 16px;
   letter-spacing: 0;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
 }
 
 .content__video-card-thumbnail {
-  height: 103px;
   min-width: 194px;
+  height: 103px;
   object-fit: cover;
   object-position: center;
 }
@@ -192,8 +190,8 @@ ol {
 .search-form {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  column-gap: 40px;
   align-items: start;
+  column-gap: 40px;
 }
 
 .search-form__fieldset {
@@ -201,18 +199,18 @@ ol {
 }
 
 .search-form__fieldset-title {
+  margin-bottom: 5px;
   font-weight: 400;
   font-size: 18px;
   line-height: 100%;
   letter-spacing: 0;
-  margin-bottom: 5px;
 }
 
 .search-form__label {
   display: flex;
   align-items: center;
-  width: fit-content;
   gap: 5px;
+  width: fit-content;
 }
 
 .search-form__label:has(.search-form__checkbox):hover .search-form__label-text {
@@ -221,20 +219,20 @@ ol {
 }
 
 .search-form__label:has(:focus-visible) {
-  outline: 1px #fff solid; 
+  outline: 1px #fff solid;
   outline-offset: 2px;
 }
 
 .search-form__textfield {
   width: 225px;
   height: 27px;
-  padding: 0 auto;
-  border-color: #fff;
   border-width: 1px 0 1px 0;
   border-style: solid;
+  border-color: #fff;
+  padding: 0 auto;
   color: #fff;
   font-family: inherit;
-  font-size: inherit; 
+  font-size: inherit;
   background-color: inherit;
   appearance: none;
 }
@@ -252,7 +250,7 @@ ol {
   gap: 15px;
 }
 
-.search-form__checkbox:checked + .search-form__pseudo-checkbox::after{
+.search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
   opacity: 1;
 }
 
@@ -261,27 +259,27 @@ ol {
   height: 19px;
   border: 1px #fff solid;
   padding: 1px;
-  cursor: pointer; 
+  cursor: pointer;
 }
 
 .search-form__pseudo-checkbox::after {
-  content: '';
+  content: "";
   display: block;
   width: 100%;
   height: 100%;
-  background-color: #fff;
   opacity: 0;
+  background-color: #fff;
 }
 
 .button {
-  border: 1px #fff solid; 
-  background-color: transparent;
+  border: 1px #fff solid;
   color: #fff;
   font-family: inherit;
-  font-size: 18px;
   font-weight: 700;
+  font-size: 18px;
   line-height: 100%;
-  cursor: pointer; 
+  background-color: transparent;
+  cursor: pointer;
 }
 
 .button:hover {
@@ -298,14 +296,14 @@ ol {
 }
 
 .button:focus-visible {
-  outline: 1px #fff solid; 
+  outline: 1px #fff solid;
   outline-offset: 2px;
 }
 
 .search-form__submit-button {
+  align-self: end;
   width: 194px;
   height: 34px;
-  align-self: end;
 }
 
 .more-button {
@@ -314,10 +312,10 @@ ol {
 }
 
 .result__video-container {
+  position: relative;
   width: 711px;
   height: 386px;
   margin-bottom: 16px;
-  position: relative;
 }
 
 .result__video {
